@@ -1,14 +1,12 @@
 # Library Management System
 
+<img width="1681" height="881" alt="Screenshot 2026-07-09 163730" src="https://github.com/user-attachments/assets/288e73ce-4275-4e29-9020-d6742fffe9b8" />
+<img width="1647" height="740" alt="Screenshot 2026-07-09 164016" src="https://github.com/user-attachments/assets/e703f2fe-04bc-4e3d-aaf3-e47212cad4e7" />
+<img width="1542" height="683" alt="Screenshot 2026-07-09 164125" src="https://github.com/user-attachments/assets/ad5d2261-f651-4186-83e0-5f7ff2ee7060" />
+<img width="1632" height="866" alt="Screenshot 2026-07-10 151757" src="https://github.com/user-attachments/assets/9cf7b502-2300-4eb7-93b6-f7037f0053f5" />
+<img width="1632" height="866" alt="login" src="https://github.com/user-attachments/assets/6af0ed4d-e549-4548-806a-d354d8662e49" />
+<img width="1676" height="800" alt="Screenshot 2026-07-10 152206" src="https://github.com/user-attachments/assets/10ea2ba9-b562-44b4-8ee7-cbaa87b8d5ed" />
 
-<img width="871" height="711" alt="Screenshot 2026-07-10 103858" src="https://github.com/user-attachments/assets/246b8266-54a8-4238-9c7f-59c1eeeab4b7" />
-<img width="1211" height="862" alt="Screenshot 2026-07-10 152047" src="https://github.com/user-attachments/assets/6fa893e5-e840-49e7-bfa4-c4797a49da8d" />
-<img width="1632" height="866" alt="Screenshot 2026-07-10 151757" src="https://github.com/user-attachments/assets/06554b03-6505-418c-b1d5-f06108f16a86" />
-<img width="1542" height="683" alt="Screenshot 2026-07-09 164125" src="https://github.com/user-attachme<img width="1676" height="800" alt="Screenshot 2026-07-10 152206" src="https://github.com/user-attachments/assets/5c122a07-34e6-4814-820c-64d6e6fa07e0" />
-nts/assets/ba811d58-cbfe-459a-8827-541574401b0a" />
-<img width="1647" height="740" alt="Screenshot 2026-07-09 164016" src="https://github.com/user-attachments/assets/831e3b3e-1520-42f3-9538-afbede79a7cd" />
-<img width="1681" height="881" alt="Screenshot 2026-07-09 163730" src="https://github.com/user-attachments/assets/2da19dea-a002-44fa-a11f-468454fe2d4b" />
-<img width="1632" height="866" alt="login" src="https://github.com/user-attachments/assets/a85c0dae-9c42-4fc3-8d94-2e38111df86d" />
 
 A web application built with **Node.js, Express, and MongoDB** on the backend, paired with a dynamic vanilla JavaScript frontend interface. This system provides user authentication through **JSON Web Tokens (JWT)** and a complete **CRUD (Create, Read, Update, Delete)** engine for cataloging books securely.
 
